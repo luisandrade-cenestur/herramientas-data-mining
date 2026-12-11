@@ -97,7 +97,20 @@ cols = ['temperature_2m', 'relative_humidity_2m', 'wind_speed_10m']
 df_pasado = df_api[df_api['time_dt'] <= ahora].tail(24).copy()
 df_pasado['real'] = df_pasado['precipitation'].apply(lambda x: 'Si' if x > 0 else 'No')
 df_futuro = df_api[df_api['time_dt'] > ahora].head(6)[['time'] + cols].copy()
- 
+
+# --- REVISION SI EXISTE PREDICCION ---
+if os.path.exists('data/historial_predicciones.csv'):
+    h_prev = pd.read_csv('data/historial_predicciones.csv')['hora_objetivo'].values
+    if df_futuro.iloc[0]['time'] in h_prev:
+        print('Hora ya registrada. Omitiendo sin hacer commit.')
+        raise SystemExit(0)
+# -------------------------------------
+
+# 2. Ejecutar el modelo seleccionado en MODELO_ACTIVO (todos en unidades originales)
+pas = df_pasado.copy()
+fut = df_futuro.copy()
+
+
 # 2. Ejecutar el modelo seleccionado en MODELO_ACTIVO (todos en unidades originales)
 pas = df_pasado.copy()
 fut = df_futuro.copy()
