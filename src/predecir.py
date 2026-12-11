@@ -104,12 +104,6 @@ if os.path.exists('data/historial_predicciones.csv'):
     if df_futuro.iloc[0]['time'] in h_prev:
         print('Hora ya registrada. Omitiendo sin hacer commit.')
         raise SystemExit(0)
-# -------------------------------------
-
-# 2. Ejecutar el modelo seleccionado en MODELO_ACTIVO (todos en unidades originales)
-pas = df_pasado.copy()
-fut = df_futuro.copy()
-
 
 # 2. Ejecutar el modelo seleccionado en MODELO_ACTIVO (todos en unidades originales)
 pas = df_pasado.copy()
