@@ -170,7 +170,7 @@ pd.DataFrame([{
 hist_path = 'data/historial_predicciones.csv'
 cols_hist = ['fecha_prediccion', 'hora_objetivo', 'modelo_codigo', 'modelo_nombre',
              'tipo_valor_extra', 'pred_llueve', 'valor_extra', 'mm_real', 'llovio_real', 'acerto']
-df_hist = pd.read_csv(hist_path) if os.path.exists(hist_path) else pd.DataFrame(columns=cols_hist)
+df_hist = pd.read_csv(hist_path, dtype=object) if os.path.exists(hist_path) else pd.DataFrame(columns=cols_hist)
  
 # 4a. Comparar horas pasadas pendientes contra la precipitación REAL recién llegada
 mapa_real = df_pasado.set_index('time')['precipitation'].to_dict()
