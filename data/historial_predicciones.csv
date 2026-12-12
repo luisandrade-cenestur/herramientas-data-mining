@@ -10,4 +10,5 @@ fecha_prediccion,hora_objetivo,modelo_codigo,modelo_nombre,tipo_valor_extra,pred
 2026-12-12 07:03,2026-12-12T08:00,RF,Random Forest (Orange .pkl),prob_pct,No,41.4,0.0,No,1
 2026-12-12 08:14,2026-12-12T09:00,RF,Random Forest (Orange .pkl),prob_pct,No,29.3,0.0,No,1
 2026-12-12 09:48,2026-12-12T10:00,RF,Random Forest (Orange .pkl),prob_pct,No,8.4,0.0,No,1
-2026-12-12 10:59,2026-12-12T11:00,RF,Random Forest (Orange .pkl),prob_pct,No,12.5,,,
+2026-12-12 10:59,2026-12-12T11:00,RF,Random Forest (Orange .pkl),prob_pct,No,12.5,0.1,Si,0
+2026-12-12 12:02,2026-12-12T13:00,RF,Random Forest (Orange .pkl),prob_pct,No,42.0,,,
