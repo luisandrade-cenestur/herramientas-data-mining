@@ -873,7 +873,7 @@
         <div class="matrix-section">
           <div class="matrix-caption">
             <span>Matriz de Confusión 2×2</span>
-            <span id="matrixSourceLabel">Fuente: Historial verificado</span>
+            <span id="matrixSourceLabel">Fuente: auditoria_24h.csv</span>
           </div>
           <table class="cm-table" aria-label="Matriz de confusión 2x2">
             <thead>
@@ -1049,11 +1049,9 @@
         if (!str) return null;
         const clean = String(str).trim();
         if (!clean) return null;
-        // Handle "YYYY-MM-DD HH:MM:SS" or ISO strings
         const normalized = clean.includes('T') ? clean : clean.replace(' ', 'T');
         const ts = Date.parse(normalized);
         if (!Number.isNaN(ts)) return ts;
-        // Fallback for "YYYY-MM-DD"
         const dateOnly = Date.parse(clean + 'T00:00:00');
         return Number.isNaN(dateOnly) ? null : dateOnly;
       }
@@ -1290,7 +1288,6 @@
           if (t) allTimestamps.push(t);
         }
         const maxTs = allTimestamps.length ? Math.max(...allTimestamps) : Date.now();
-        // Anchor to real-time if data is recent (<= 48h), else anchor to latest dataset timestamp
         const anchorTs = (Date.now() - maxTs > 48 * 3600 * 1000 && maxTs > 0) ? maxTs : Date.now();
 
         let cutoffMs = 0;
@@ -1351,7 +1348,7 @@
         renderForecast6h();
         renderHourlyChart(filteredHist);
         renderDynamicChart(filteredHist, effectiveTipo);
-        renderTrendAndMatrix(filteredHist, filteredAud);
+        renderTrendAndMatrix(filteredAud);
         renderHistoryTable(filteredHist);
       }
 
@@ -1428,7 +1425,6 @@
         let auditDetail = '';
 
         if (filteredAud.length > 0) {
-          // Take the latest date entries in filteredAud
           const latestDate = filteredAud[filteredAud.length - 1].fecha_ecuador;
           const latestSlice = filteredAud.filter(r => r.fecha_ecuador === latestDate);
           const sumVP = latestSlice.reduce((s, r) => s + r.vp, 0);
@@ -1641,7 +1637,6 @@
         const emptyEl = document.getElementById('hourlyEmpty');
         const metaEl = document.getElementById('metaHourly');
 
-        // Chronological order (oldest -> newest) for time-series chart, last 36 verified points max for clarity
         const verified = filteredHist
           .filter(r => r.acerto !== null && r.pred_llueve !== null && r.llovio_real !== null)
           .slice(0, 36)
@@ -1664,7 +1659,6 @@
         metaEl.textContent = `${hits} aciertos / ${verified.length} horas (${((hits / verified.length) * 100).toFixed(1)}%)`;
 
         const labels = verified.map(r => formatShortHour(r.hora_objetivo || r.fecha_prediccion));
-        // Encode state height so hits (1) and misses (-1) are unmistakably separated
         const outcomeValues = verified.map(r => (r.acerto === 1 ? 1 : -1));
         const barColors = verified.map(r => (r.acerto === 1 ? PALETTE.ok : PALETTE.danger));
 
@@ -1968,8 +1962,8 @@
         }
       }
 
-      // ---------- 3c. Tendencia Efectividad 24h + Matriz Confusión 2x2 ----------
-      function renderTrendAndMatrix(filteredHist, filteredAud) {
+      // ---------- 3c. Tendencia Efectividad 24h + Matriz Confusión 2x2 (desde auditoria_24h.csv) ----------
+      function renderTrendAndMatrix(filteredAud) {
         const trendWrap = document.getElementById('trendChartWrap');
         const trendEmpty = document.getElementById('trendEmpty');
         const metaTrend = document.getElementById('metaTrend');
@@ -1988,7 +1982,6 @@
           trendEmpty.style.display = 'none';
           metaTrend.textContent = `${filteredAud.length} registros de auditoría`;
 
-          // Group by fecha_ecuador if 'Todos' has multiple models on same date
           const byDate = new Map();
           filteredAud.forEach(r => {
             const key = r.fecha_ecuador;
@@ -2069,34 +2062,32 @@
           });
         }
 
-        // Confusion Matrix 2x2 Calculation
+        // Confusion Matrix 2x2 — Exclusively from the latest ingestion in auditoria_24h.csv
         let vp = 0, vn = 0, fp = 0, fn = 0;
-        let sourceLabel = 'Fuente: Historial verificado';
+        let sourceLabel = 'Fuente: auditoria_24h.csv (sin registros)';
 
-        const verified = filteredHist.filter(r => r.pred_llueve !== null && r.llovio_real !== null);
-        if (verified.length > 0) {
-          verified.forEach(r => {
-            if (r.pred_llueve === 1 && r.llovio_real === 1) vp++;
-            else if (r.pred_llueve === 0 && r.llovio_real === 0) vn++;
-            else if (r.pred_llueve === 1 && r.llovio_real === 0) fp++;
-            else if (r.pred_llueve === 0 && r.llovio_real === 1) fn++;
+        const audPool = state.auditoria
+          .filter(r => state.selectedModel === 'Todos' || r.modelo_codigo === state.selectedModel)
+          .sort((a, b) => (a.ts - b.ts) || a.fecha_ecuador.localeCompare(b.fecha_ecuador));
+
+        if (audPool.length > 0) {
+          const latestDate = audPool[audPool.length - 1].fecha_ecuador;
+          const latestSlice = audPool.filter(r => r.fecha_ecuador === latestDate);
+
+          // Deduplicate by modelo_codigo keeping the last row in case of re-ingestion at same timestamp
+          const byModel = new Map();
+          latestSlice.forEach(r => {
+            byModel.set(r.modelo_codigo || '__default__', r);
           });
-          sourceLabel = `Fuente: Historial filtrado (${verified.length} h)`;
-        } else if (filteredAud.length > 0) {
-          const latestDate = filteredAud[filteredAud.length - 1].fecha_ecuador;
-          const latestSlice = filteredAud.filter(r => r.fecha_ecuador === latestDate);
-          vp = latestSlice.reduce((s, r) => s + r.vp, 0);
-          vn = latestSlice.reduce((s, r) => s + r.vn, 0);
-          fp = latestSlice.reduce((s, r) => s + r.fp, 0);
-          fn = latestSlice.reduce((s, r) => s + r.fn, 0);
-          sourceLabel = `Fuente: Auditoría 24h (${latestDate})`;
-        } else if (state.estado && state.estado.auditoria_24h) {
-          const a = state.estado.auditoria_24h;
-          vp = parseNum(a.vp) ?? 0;
-          vn = parseNum(a.vn) ?? 0;
-          fp = parseNum(a.fp) ?? 0;
-          fn = parseNum(a.fn) ?? 0;
-          sourceLabel = 'Fuente: estado_clima.json';
+          const finalRows = Array.from(byModel.values());
+
+          vp = finalRows.reduce((s, r) => s + r.vp, 0);
+          vn = finalRows.reduce((s, r) => s + r.vn, 0);
+          fp = finalRows.reduce((s, r) => s + r.fp, 0);
+          fn = finalRows.reduce((s, r) => s + r.fn, 0);
+
+          const modelTag = state.selectedModel !== 'Todos' ? ` · ${state.selectedModel}` : '';
+          sourceLabel = `auditoria_24h.csv · Última ingesta: ${latestDate}${modelTag}`;
         }
 
         document.getElementById('matrixSourceLabel').textContent = sourceLabel;
