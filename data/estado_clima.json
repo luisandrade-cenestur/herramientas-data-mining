@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-12 04:56",
+  "actualizado_ecuador": "2026-12-12 06:00",
   "sector": "Carapungo",
   "modelo_codigo": "RF",
   "modelo_nombre": "Random Forest (Orange .pkl)",
@@ -12,28 +12,12 @@
     "vp": 8
   },
   "resumen_vivo": {
-    "horas_verificadas": 6,
-    "aciertos": 4,
+    "horas_verificadas": 7,
+    "aciertos": 5,
     "fallos": 2,
-    "efectividad_viva_pct": 66.7
+    "efectividad_viva_pct": 71.4
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-12T05:00",
-      "temperature_2m": 11.6,
-      "relative_humidity_2m": 94,
-      "wind_speed_10m": 5.1,
-      "pred_llueve": "No",
-      "valor_extra": 25.9
-    },
-    {
-      "time": "2026-12-12T06:00",
-      "temperature_2m": 11.7,
-      "relative_humidity_2m": 93,
-      "wind_speed_10m": 5.8,
-      "pred_llueve": "No",
-      "valor_extra": 37.1
-    },
     {
       "time": "2026-12-12T07:00",
       "temperature_2m": 12.8,
@@ -65,6 +49,22 @@
       "wind_speed_10m": 3.0,
       "pred_llueve": "No",
       "valor_extra": 8.4
+    },
+    {
+      "time": "2026-12-12T11:00",
+      "temperature_2m": 19.2,
+      "relative_humidity_2m": 53,
+      "wind_speed_10m": 0.8,
+      "pred_llueve": "No",
+      "valor_extra": 6.0
+    },
+    {
+      "time": "2026-12-12T12:00",
+      "temperature_2m": 20.6,
+      "relative_humidity_2m": 52,
+      "wind_speed_10m": 1.8,
+      "pred_llueve": "No",
+      "valor_extra": 19.5
     }
   ]
 }
