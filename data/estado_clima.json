@@ -1,70 +1,70 @@
 {
-  "actualizado_ecuador": "2026-12-12 01:27",
+  "actualizado_ecuador": "2026-12-12 03:21",
   "sector": "Carapungo",
   "modelo_codigo": "RF",
   "modelo_nombre": "Random Forest (Orange .pkl)",
   "tipo_valor_extra": "prob_pct",
   "auditoria_24h": {
-    "efectividad_pct": 58.3,
-    "vn": 8,
-    "fp": 2,
-    "fn": 8,
-    "vp": 6
+    "efectividad_pct": 62.5,
+    "vn": 7,
+    "fp": 4,
+    "fn": 5,
+    "vp": 8
   },
   "resumen_vivo": {
-    "horas_verificadas": 4,
+    "horas_verificadas": 5,
     "aciertos": 3,
-    "fallos": 1,
-    "efectividad_viva_pct": 75.0
+    "fallos": 2,
+    "efectividad_viva_pct": 60.0
   },
   "pronostico_6h": [
     {
-      "time": "2026-12-12T02:00",
-      "temperature_2m": 12.1,
-      "relative_humidity_2m": 93,
-      "wind_speed_10m": 4.1,
-      "pred_llueve": "No",
-      "valor_extra": 35.4
-    },
-    {
-      "time": "2026-12-12T03:00",
-      "temperature_2m": 11.9,
-      "relative_humidity_2m": 90,
-      "wind_speed_10m": 4.1,
-      "pred_llueve": "No",
-      "valor_extra": 25.9
-    },
-    {
       "time": "2026-12-12T04:00",
       "temperature_2m": 11.7,
-      "relative_humidity_2m": 88,
-      "wind_speed_10m": 5.0,
+      "relative_humidity_2m": 97,
+      "wind_speed_10m": 7.1,
       "pred_llueve": "No",
-      "valor_extra": 25.9
+      "valor_extra": 46.5
     },
     {
       "time": "2026-12-12T05:00",
-      "temperature_2m": 11.5,
-      "relative_humidity_2m": 87,
-      "wind_speed_10m": 4.5,
+      "temperature_2m": 11.6,
+      "relative_humidity_2m": 94,
+      "wind_speed_10m": 5.1,
       "pred_llueve": "No",
       "valor_extra": 25.9
     },
     {
       "time": "2026-12-12T06:00",
-      "temperature_2m": 11.4,
-      "relative_humidity_2m": 88,
-      "wind_speed_10m": 3.8,
+      "temperature_2m": 11.7,
+      "relative_humidity_2m": 93,
+      "wind_speed_10m": 5.8,
       "pred_llueve": "No",
-      "valor_extra": 19.5
+      "valor_extra": 37.1
     },
     {
       "time": "2026-12-12T07:00",
-      "temperature_2m": 12.5,
-      "relative_humidity_2m": 87,
-      "wind_speed_10m": 6.0,
+      "temperature_2m": 12.8,
+      "relative_humidity_2m": 86,
+      "wind_speed_10m": 6.9,
       "pred_llueve": "Si",
-      "valor_extra": 54.8
+      "valor_extra": 60.0
+    },
+    {
+      "time": "2026-12-12T08:00",
+      "temperature_2m": 15.4,
+      "relative_humidity_2m": 66,
+      "wind_speed_10m": 5.2,
+      "pred_llueve": "No",
+      "valor_extra": 41.4
+    },
+    {
+      "time": "2026-12-12T09:00",
+      "temperature_2m": 17.2,
+      "relative_humidity_2m": 58,
+      "wind_speed_10m": 5.0,
+      "pred_llueve": "No",
+      "valor_extra": 29.3
     }
   ]
 }
