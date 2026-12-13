@@ -19,3 +19,4 @@ fecha_ecuador,modelo_codigo,modelo_nombre,efectividad_24h_pct,vn,fp,fn,vp
 2026-12-12 18:59,RF,Random Forest (Orange .pkl),62.5,10,4,5,5
 2026-12-12 20:35,RF,Random Forest (Orange .pkl),66.7,11,4,4,5
 2026-12-12 21:21,LOGISTICA,Regresión Logística (Orange),75.0,10,5,1,8
+2026-12-12 22:21,LOGISTICA,Regresión Logística (Orange),79.2,11,4,1,8
