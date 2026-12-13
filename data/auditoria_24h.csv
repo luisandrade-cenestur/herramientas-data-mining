@@ -21,3 +21,4 @@ fecha_ecuador,modelo_codigo,modelo_nombre,efectividad_24h_pct,vn,fp,fn,vp
 2026-12-12 21:21,LOGISTICA,Regresión Logística (Orange),75.0,10,5,1,8
 2026-12-12 22:21,LOGISTICA,Regresión Logística (Orange),79.2,11,4,1,8
 2026-12-13 00:43,LOGISTICA,Regresión Logística (Orange),83.3,13,3,1,7
+2026-12-13 02:54,LOGISTICA,Regresión Logística (Orange),83.3,15,3,1,5
