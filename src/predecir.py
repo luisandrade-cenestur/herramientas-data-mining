@@ -6,7 +6,7 @@ import pandas as pd
 # ======================================================================
 # BLOQUE DE CONFIGURACIÓN (SOLO EDITA ESTA SECCIÓN — IGUAL QUE SESIÓN 4)
 # ======================================================================
-MODELO_ACTIVO = 'RF'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
+MODELO_ACTIVO = 'LOGISTICA'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
  
 LAT, LON = -0.096767, -78.450255   # Coordenadas de TU casa
 SECTOR   = 'Carapungo'       # Sector general (SIN dirección exacta)
