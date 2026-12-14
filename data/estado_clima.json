@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-14 12:12",
+  "actualizado_ecuador": "2026-12-14 13:58",
   "sector": "Carapungo",
   "modelo_codigo": "LOGISTICA",
   "modelo_nombre": "Regresión Logística (Orange)",
@@ -12,20 +12,12 @@
     "vp": 2
   },
   "resumen_vivo": {
-    "horas_verificadas": 44,
+    "horas_verificadas": 45,
     "aciertos": 31,
-    "fallos": 13,
-    "efectividad_viva_pct": 70.5
+    "fallos": 14,
+    "efectividad_viva_pct": 68.9
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-14T13:00",
-      "temperature_2m": 22.3,
-      "relative_humidity_2m": 47,
-      "wind_speed_10m": 6.1,
-      "pred_llueve": "Si",
-      "valor_extra": 52.1
-    },
     {
       "time": "2026-12-14T14:00",
       "temperature_2m": 23.3,
@@ -65,6 +57,14 @@
       "wind_speed_10m": 4.2,
       "pred_llueve": "Si",
       "valor_extra": 72.6
+    },
+    {
+      "time": "2026-12-14T19:00",
+      "temperature_2m": 16.1,
+      "relative_humidity_2m": 87,
+      "wind_speed_10m": 3.9,
+      "pred_llueve": "Si",
+      "valor_extra": 77.8
     }
   ]
 }
