@@ -49,4 +49,5 @@ fecha_prediccion,hora_objetivo,modelo_codigo,modelo_nombre,tipo_valor_extra,pred
 2026-12-14 16:40,2026-12-14T17:00,LOGISTICA,Regresión Logística (Orange),prob_pct,Si,74.0,0.0,No,0
 2026-12-14 17:52,2026-12-14T18:00,LOGISTICA,Regresión Logística (Orange),prob_pct,Si,76.4,0.0,No,0
 2026-12-14 19:07,2026-12-14T20:00,LOGISTICA,Regresión Logística (Orange),prob_pct,Si,68.5,0.0,No,0
-2026-12-14 20:40,2026-12-14T21:00,LOGISTICA,Regresión Logística (Orange),prob_pct,Si,68.2,,,
+2026-12-14 20:40,2026-12-14T21:00,LOGISTICA,Regresión Logística (Orange),prob_pct,Si,68.2,0.0,No,0
+2026-12-14 22:17,2026-12-14T23:00,LOGISTICA,Regresión Logística (Orange),prob_pct,No,44.4,,,
