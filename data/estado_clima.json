@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-15 18:51",
+  "actualizado_ecuador": "2026-12-15 20:04",
   "sector": "Carapungo",
   "modelo_codigo": "LOGISTICA",
   "modelo_nombre": "Regresión Logística (Orange)",
@@ -12,28 +12,12 @@
     "vp": 3
   },
   "resumen_vivo": {
-    "horas_verificadas": 63,
+    "horas_verificadas": 64,
     "aciertos": 40,
-    "fallos": 23,
-    "efectividad_viva_pct": 63.5
+    "fallos": 24,
+    "efectividad_viva_pct": 62.5
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-15T19:00",
-      "temperature_2m": 16.1,
-      "relative_humidity_2m": 87,
-      "wind_speed_10m": 5.8,
-      "pred_llueve": "Si",
-      "valor_extra": 86.4
-    },
-    {
-      "time": "2026-12-15T20:00",
-      "temperature_2m": 15.8,
-      "relative_humidity_2m": 91,
-      "wind_speed_10m": 4.2,
-      "pred_llueve": "Si",
-      "valor_extra": 85.8
-    },
     {
       "time": "2026-12-15T21:00",
       "temperature_2m": 15.7,
@@ -65,6 +49,22 @@
       "wind_speed_10m": 3.8,
       "pred_llueve": "Si",
       "valor_extra": 59.0
+    },
+    {
+      "time": "2026-12-16T01:00",
+      "temperature_2m": 13.7,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 4.6,
+      "pred_llueve": "No",
+      "valor_extra": 46.1
+    },
+    {
+      "time": "2026-12-16T02:00",
+      "temperature_2m": 13.6,
+      "relative_humidity_2m": 81,
+      "wind_speed_10m": 4.2,
+      "pred_llueve": "No",
+      "valor_extra": 14.7
     }
   ]
 }
