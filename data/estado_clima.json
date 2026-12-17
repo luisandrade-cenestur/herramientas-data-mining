@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-17 10:20",
+  "actualizado_ecuador": "2026-12-17 11:16",
   "sector": "Carapungo",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
@@ -12,20 +12,12 @@
     "vp": 3
   },
   "resumen_vivo": {
-    "horas_verificadas": 102,
-    "aciertos": 70,
+    "horas_verificadas": 103,
+    "aciertos": 71,
     "fallos": 32,
-    "efectividad_viva_pct": 68.6
+    "efectividad_viva_pct": 68.9
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-17T11:00",
-      "temperature_2m": 21.1,
-      "relative_humidity_2m": 48,
-      "wind_speed_10m": 2.5,
-      "pred_llueve": "No",
-      "valor_extra": 0.0
-    },
     {
       "time": "2026-12-17T12:00",
       "temperature_2m": 22.0,
@@ -63,6 +55,14 @@
       "temperature_2m": 17.6,
       "relative_humidity_2m": 84,
       "wind_speed_10m": 7.2,
+      "pred_llueve": "Si",
+      "valor_extra": 83.3
+    },
+    {
+      "time": "2026-12-17T17:00",
+      "temperature_2m": 16.1,
+      "relative_humidity_2m": 88,
+      "wind_speed_10m": 5.3,
       "pred_llueve": "Si",
       "valor_extra": 83.3
     }
