@@ -109,4 +109,5 @@ fecha_prediccion,hora_objetivo,modelo_codigo,modelo_nombre,tipo_valor_extra,pred
 2026-12-17 17:09,2026-12-17T18:00,KNN,k-NN (Orange .pkl),prob_pct,Si,83.3,0.1,Si,1
 2026-12-17 18:04,2026-12-17T19:00,KNN,k-NN (Orange .pkl),prob_pct,Si,100.0,0.4,Si,1
 2026-12-17 19:50,2026-12-17T20:00,KNN,k-NN (Orange .pkl),prob_pct,No,50.0,0.4,Si,0
-2026-12-17 21:48,2026-12-17T22:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,,,
+2026-12-17 21:48,2026-12-17T22:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,0.4,Si,0
+2026-12-17 22:47,2026-12-17T23:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,,,
