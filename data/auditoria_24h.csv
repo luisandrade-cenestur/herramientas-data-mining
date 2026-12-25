@@ -277,3 +277,4 @@ fecha_ecuador,modelo_codigo,modelo_nombre,efectividad_24h_pct,vn,fp,fn,vp
 2026-12-25 00:05,ARBOL,Árbol de Decisión (Orange),83.3,14,3,1,6
 2026-12-25 01:05,ARBOL,Árbol de Decisión (Orange),87.5,15,2,1,6
 2026-12-25 02:05,ARBOL,Árbol de Decisión (Orange),91.7,16,1,1,6
+2026-12-25 03:05,ARBOL,Árbol de Decisión (Orange),95.8,16,1,0,7
