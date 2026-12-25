@@ -1,36 +1,28 @@
 {
-  "actualizado_ecuador": "2026-12-25 14:05",
+  "actualizado_ecuador": "2026-12-25 15:05",
   "sector": "Carapungo",
   "modelo_codigo": "ARBOL",
   "modelo_nombre": "Árbol de Decisión (Orange)",
   "tipo_valor_extra": "ninguno",
   "auditoria_24h": {
-    "efectividad_pct": 79.2,
-    "vn": 12,
-    "fp": 2,
-    "fn": 3,
+    "efectividad_pct": 91.7,
+    "vn": 15,
+    "fp": 1,
+    "fn": 1,
     "vp": 7
   },
   "resumen_vivo": {
-    "horas_verificadas": 289,
-    "aciertos": 209,
+    "horas_verificadas": 290,
+    "aciertos": 210,
     "fallos": 80,
-    "efectividad_viva_pct": 72.3
+    "efectividad_viva_pct": 72.4
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-25T15:00",
-      "temperature_2m": 18.4,
-      "relative_humidity_2m": 71,
-      "wind_speed_10m": 8.4,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
     {
       "time": "2026-12-25T16:00",
       "temperature_2m": 17.7,
       "relative_humidity_2m": 72,
-      "wind_speed_10m": 10.5,
+      "wind_speed_10m": 5.2,
       "pred_llueve": "Si",
       "valor_extra": null
     },
@@ -38,7 +30,7 @@
       "time": "2026-12-25T17:00",
       "temperature_2m": 16.7,
       "relative_humidity_2m": 77,
-      "wind_speed_10m": 6.3,
+      "wind_speed_10m": 4.5,
       "pred_llueve": "Si",
       "valor_extra": null
     },
@@ -46,7 +38,7 @@
       "time": "2026-12-25T18:00",
       "temperature_2m": 15.2,
       "relative_humidity_2m": 88,
-      "wind_speed_10m": 3.0,
+      "wind_speed_10m": 4.7,
       "pred_llueve": "Si",
       "valor_extra": null
     },
@@ -54,7 +46,7 @@
       "time": "2026-12-25T19:00",
       "temperature_2m": 14.3,
       "relative_humidity_2m": 91,
-      "wind_speed_10m": 2.8,
+      "wind_speed_10m": 3.3,
       "pred_llueve": "Si",
       "valor_extra": null
     },
@@ -62,7 +54,15 @@
       "time": "2026-12-25T20:00",
       "temperature_2m": 14.3,
       "relative_humidity_2m": 92,
-      "wind_speed_10m": 1.4,
+      "wind_speed_10m": 1.2,
+      "pred_llueve": "Si",
+      "valor_extra": null
+    },
+    {
+      "time": "2026-12-25T21:00",
+      "temperature_2m": 14.4,
+      "relative_humidity_2m": 94,
+      "wind_speed_10m": 2.2,
       "pred_llueve": "Si",
       "valor_extra": null
     }
