@@ -1,39 +1,23 @@
 {
-  "actualizado_ecuador": "2026-12-26 15:05",
+  "actualizado_ecuador": "2026-12-26 17:05",
   "sector": "Carapungo",
   "modelo_codigo": "ARBOL",
   "modelo_nombre": "Árbol de Decisión (Orange)",
   "tipo_valor_extra": "ninguno",
   "auditoria_24h": {
-    "efectividad_pct": 58.3,
+    "efectividad_pct": 66.7,
     "vn": 7,
-    "fp": 7,
+    "fp": 5,
     "fn": 3,
-    "vp": 7
+    "vp": 9
   },
   "resumen_vivo": {
-    "horas_verificadas": 314,
-    "aciertos": 224,
+    "horas_verificadas": 315,
+    "aciertos": 225,
     "fallos": 90,
-    "efectividad_viva_pct": 71.3
+    "efectividad_viva_pct": 71.4
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-26T16:00",
-      "temperature_2m": 15.6,
-      "relative_humidity_2m": 89,
-      "wind_speed_10m": 10.0,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
-    {
-      "time": "2026-12-26T17:00",
-      "temperature_2m": 15.3,
-      "relative_humidity_2m": 92,
-      "wind_speed_10m": 6.5,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
     {
       "time": "2026-12-26T18:00",
       "temperature_2m": 14.8,
@@ -63,6 +47,22 @@
       "temperature_2m": 13.9,
       "relative_humidity_2m": 95,
       "wind_speed_10m": 2.0,
+      "pred_llueve": "Si",
+      "valor_extra": null
+    },
+    {
+      "time": "2026-12-26T22:00",
+      "temperature_2m": 13.7,
+      "relative_humidity_2m": 96,
+      "wind_speed_10m": 1.6,
+      "pred_llueve": "Si",
+      "valor_extra": null
+    },
+    {
+      "time": "2026-12-26T23:00",
+      "temperature_2m": 13.6,
+      "relative_humidity_2m": 97,
+      "wind_speed_10m": 3.2,
       "pred_llueve": "Si",
       "valor_extra": null
     }
