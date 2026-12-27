@@ -1,31 +1,23 @@
 {
-  "actualizado_ecuador": "2026-12-26 18:05",
+  "actualizado_ecuador": "2026-12-26 19:05",
   "sector": "Carapungo",
   "modelo_codigo": "ARBOL",
   "modelo_nombre": "Árbol de Decisión (Orange)",
   "tipo_valor_extra": "ninguno",
   "auditoria_24h": {
-    "efectividad_pct": 70.8,
+    "efectividad_pct": 75.0,
     "vn": 7,
-    "fp": 4,
+    "fp": 3,
     "fn": 3,
-    "vp": 10
+    "vp": 11
   },
   "resumen_vivo": {
-    "horas_verificadas": 316,
-    "aciertos": 226,
+    "horas_verificadas": 317,
+    "aciertos": 227,
     "fallos": 90,
-    "efectividad_viva_pct": 71.5
+    "efectividad_viva_pct": 71.6
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-26T19:00",
-      "temperature_2m": 14.4,
-      "relative_humidity_2m": 90,
-      "wind_speed_10m": 3.5,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
     {
       "time": "2026-12-26T20:00",
       "temperature_2m": 14.2,
@@ -63,6 +55,14 @@
       "temperature_2m": 13.5,
       "relative_humidity_2m": 99,
       "wind_speed_10m": 3.2,
+      "pred_llueve": "No",
+      "valor_extra": null
+    },
+    {
+      "time": "2026-12-27T01:00",
+      "temperature_2m": 12.7,
+      "relative_humidity_2m": 100,
+      "wind_speed_10m": 0.0,
       "pred_llueve": "No",
       "valor_extra": null
     }
