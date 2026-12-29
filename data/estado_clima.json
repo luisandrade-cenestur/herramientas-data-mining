@@ -1,68 +1,68 @@
 {
-  "actualizado_ecuador": "2026-12-29 08:05",
+  "actualizado_ecuador": "2026-12-29 09:05",
   "sector": "Carapungo",
   "modelo_codigo": "ARBOL",
   "modelo_nombre": "Árbol de Decisión (Orange)",
   "tipo_valor_extra": "ninguno",
   "auditoria_24h": {
-    "efectividad_pct": 75.0,
-    "vn": 8,
-    "fp": 3,
-    "fn": 3,
-    "vp": 10
+    "efectividad_pct": 62.5,
+    "vn": 7,
+    "fp": 5,
+    "fn": 4,
+    "vp": 8
   },
   "resumen_vivo": {
-    "horas_verificadas": 378,
-    "aciertos": 267,
+    "horas_verificadas": 379,
+    "aciertos": 268,
     "fallos": 111,
-    "efectividad_viva_pct": 70.6
+    "efectividad_viva_pct": 70.7
   },
   "pronostico_6h": [
     {
-      "time": "2026-12-29T09:00",
-      "temperature_2m": 15.9,
-      "relative_humidity_2m": 71,
-      "wind_speed_10m": 0.9,
-      "pred_llueve": "No",
-      "valor_extra": null
-    },
-    {
       "time": "2026-12-29T10:00",
-      "temperature_2m": 18.3,
-      "relative_humidity_2m": 64,
-      "wind_speed_10m": 3.1,
+      "temperature_2m": 17.0,
+      "relative_humidity_2m": 67,
+      "wind_speed_10m": 3.3,
       "pred_llueve": "No",
       "valor_extra": null
     },
     {
       "time": "2026-12-29T11:00",
-      "temperature_2m": 19.4,
-      "relative_humidity_2m": 61,
-      "wind_speed_10m": 5.6,
+      "temperature_2m": 18.8,
+      "relative_humidity_2m": 62,
+      "wind_speed_10m": 2.9,
       "pred_llueve": "No",
       "valor_extra": null
     },
     {
       "time": "2026-12-29T12:00",
-      "temperature_2m": 20.1,
-      "relative_humidity_2m": 60,
+      "temperature_2m": 19.7,
+      "relative_humidity_2m": 59,
       "wind_speed_10m": 6.9,
       "pred_llueve": "No",
       "valor_extra": null
     },
     {
       "time": "2026-12-29T13:00",
-      "temperature_2m": 18.2,
-      "relative_humidity_2m": 72,
-      "wind_speed_10m": 8.7,
-      "pred_llueve": "Si",
+      "temperature_2m": 19.4,
+      "relative_humidity_2m": 63,
+      "wind_speed_10m": 9.6,
+      "pred_llueve": "No",
       "valor_extra": null
     },
     {
       "time": "2026-12-29T14:00",
-      "temperature_2m": 18.2,
-      "relative_humidity_2m": 79,
-      "wind_speed_10m": 3.3,
+      "temperature_2m": 18.8,
+      "relative_humidity_2m": 73,
+      "wind_speed_10m": 6.9,
+      "pred_llueve": "Si",
+      "valor_extra": null
+    },
+    {
+      "time": "2026-12-29T15:00",
+      "temperature_2m": 18.9,
+      "relative_humidity_2m": 75,
+      "wind_speed_10m": 9.5,
       "pred_llueve": "Si",
       "valor_extra": null
     }
