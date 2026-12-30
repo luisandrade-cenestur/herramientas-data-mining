@@ -399,4 +399,5 @@ fecha_prediccion,hora_objetivo,modelo_codigo,modelo_nombre,tipo_valor_extra,pred
 2026-12-30 03:05,2026-12-30T04:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,0.0,No,1
 2026-12-30 04:05,2026-12-30T05:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,0.0,No,1
 2026-12-30 05:05,2026-12-30T06:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,0.0,No,1
-2026-12-30 06:05,2026-12-30T07:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,,,
+2026-12-30 06:05,2026-12-30T07:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,0.0,No,1
+2026-12-30 07:05,2026-12-30T08:00,ARBOL,Árbol de Decisión (Orange),ninguno,No,,,,
