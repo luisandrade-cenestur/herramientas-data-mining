@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2027-01-01 19:05",
+  "actualizado_ecuador": "2027-01-01 20:05",
   "sector": "Carapungo",
   "modelo_codigo": "ARBOL",
   "modelo_nombre": "Árbol de Decisión (Orange)",
@@ -12,38 +12,22 @@
     "vp": 16
   },
   "resumen_vivo": {
-    "horas_verificadas": 459,
-    "aciertos": 327,
+    "horas_verificadas": 460,
+    "aciertos": 328,
     "fallos": 132,
-    "efectividad_viva_pct": 71.2
+    "efectividad_viva_pct": 71.3
   },
   "pronostico_6h": [
     {
-      "time": "2027-01-01T20:00",
-      "temperature_2m": 14.3,
-      "relative_humidity_2m": 94,
-      "wind_speed_10m": 2.2,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
-    {
       "time": "2027-01-01T21:00",
-      "temperature_2m": 14.2,
+      "temperature_2m": 14.1,
       "relative_humidity_2m": 94,
-      "wind_speed_10m": 0.6,
+      "wind_speed_10m": 2.4,
       "pred_llueve": "Si",
       "valor_extra": null
     },
     {
       "time": "2027-01-01T22:00",
-      "temperature_2m": 14.4,
-      "relative_humidity_2m": 93,
-      "wind_speed_10m": 0.9,
-      "pred_llueve": "Si",
-      "valor_extra": null
-    },
-    {
-      "time": "2027-01-01T23:00",
       "temperature_2m": 13.8,
       "relative_humidity_2m": 94,
       "wind_speed_10m": 1.1,
@@ -51,19 +35,35 @@
       "valor_extra": null
     },
     {
-      "time": "2027-01-02T00:00",
-      "temperature_2m": 13.7,
-      "relative_humidity_2m": 94,
-      "wind_speed_10m": 1.9,
+      "time": "2027-01-01T23:00",
+      "temperature_2m": 13.4,
+      "relative_humidity_2m": 97,
+      "wind_speed_10m": 2.4,
       "pred_llueve": "Si",
       "valor_extra": null
     },
     {
+      "time": "2027-01-02T00:00",
+      "temperature_2m": 13.4,
+      "relative_humidity_2m": 98,
+      "wind_speed_10m": 5.9,
+      "pred_llueve": "No",
+      "valor_extra": null
+    },
+    {
       "time": "2027-01-02T01:00",
-      "temperature_2m": 13.5,
-      "relative_humidity_2m": 95,
-      "wind_speed_10m": 3.1,
-      "pred_llueve": "Si",
+      "temperature_2m": 12.9,
+      "relative_humidity_2m": 98,
+      "wind_speed_10m": 3.7,
+      "pred_llueve": "No",
+      "valor_extra": null
+    },
+    {
+      "time": "2027-01-02T02:00",
+      "temperature_2m": 12.8,
+      "relative_humidity_2m": 98,
+      "wind_speed_10m": 1.5,
+      "pred_llueve": "No",
       "valor_extra": null
     }
   ]
